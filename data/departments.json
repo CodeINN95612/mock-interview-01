@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Engineering", "manager": "Carol Williams" },
+  { "id": 2, "name": "Marketing", "manager": "Henry Taylor" },
+  { "id": 3, "name": "Operations", "manager": "David Brown" },
+  { "id": 4, "name": "Finance", "manager": "Irene Davis" }
+]
